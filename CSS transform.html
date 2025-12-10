@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        img{
+            width: 300px;
+            height: 300px;
+            margin-left:100px;
+            margin-top:100px;
+            border: black;
+            transition: transform 2s;
+
+            
+
+        }
+
+        img:hover{
+            transform: rotate(45deg);
+            
+        }
+
+        #room:hover{
+            transform: scale(3);
+        }
+      
+       div{
+        width: 200px;
+        height: 200px;
+       }
+        #first{
+            background-color: rgb(173, 121, 57);
+            position: relative;
+            left: 50px;
+
+        }
+
+         #second{
+            background-color: rgb(10, 125, 182);
+             position: relative;
+            left: 100px;
+
+        }
+
+         #third{
+            background-color: rgb(198, 15, 113);
+              position: relative;
+            left: 150px;
+            transition: 2s;
+         }
+
+          #third:hover{
+            border-radius:50%;
+          }
+
+          
+
+    </style>
+
+</head>
+<body>
+
+    <img src="apple.jpg.png">
+
+    <img id="room" src="image.jpg">
+
+    <div id="first"></div>
+     
+     <div id="second"></div>
+
+      <div id="third"></div>
+
+
+      
+
+
+
+    
+</body>
+</html>
